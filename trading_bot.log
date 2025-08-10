@@ -1,0 +1,115 @@
+2025-08-02 08:56:10,055 - __main__ - INFO - >>> Automated Trading Bot Started <<<
+2025-08-02 08:56:10,055 - __main__ - INFO - Strategy scheduled for every sunday at 22:15 (Europe/Stockholm)
+2025-08-02 08:58:48,336 - __main__ - INFO - Bot stopped manually by user.
+2025-08-02 08:59:00,994 - __main__ - INFO - >>> Automated Trading Bot Started <<<
+2025-08-02 08:59:00,995 - __main__ - INFO - Strategy scheduled for every sunday at 22:15 (Europe/Stockholm)
+2025-08-02 08:59:01,071 - __main__ - INFO - Scheduler triggered. Running the trading strategy.
+2025-08-02 08:59:01,072 - strategy_logic - INFO - ==================================================
+2025-08-02 08:59:01,086 - strategy_logic - INFO - Trading logic shuru... Time: 2025-08-02 05:29:01.086571+02:00
+2025-08-02 08:59:01,089 - mt5_connector - ERROR - MT5 initialize failed, error code: (-10003, 'IPC initialize failed, MetaTrader 5 x64 not found')
+2025-08-02 08:59:02,055 - telegram_notifier - INFO - Telegram notification safalta se bheja gaya.
+2025-08-02 10:52:05,406 - __main__ - INFO - Bot stopped manually by user.
+2025-08-02 10:57:11,935 - __main__ - INFO - >>> Automated Trading Bot Started <<<
+2025-08-02 10:57:11,935 - __main__ - INFO - Strategy scheduled for every sunday at 22:15 (Europe/Stockholm)
+2025-08-02 10:57:14,435 - __main__ - INFO - Scheduler triggered. Running the trading strategy.
+2025-08-02 10:57:14,435 - strategy_logic - INFO - ==================================================
+2025-08-02 10:57:14,435 - strategy_logic - INFO - Trading logic shuru... Time: 2025-08-02 07:27:14.435865+02:00
+2025-08-02 10:57:14,449 - mt5_connector - INFO - MT5 connected and logged in to account 95136467.
+2025-08-02 10:57:14,451 - mt5_connector - ERROR - Price fetching me error aaya: 'TerminalInfo' object has no attribute 'timezone'
+Traceback (most recent call last):
+  File "C:\MTradingBot\mt5_connector.py", line 45, in get_market_prices
+    broker_tz_str = terminal_info.timezone
+                    ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TerminalInfo' object has no attribute 'timezone'
+2025-08-02 10:57:14,472 - strategy_logic - WARNING - Price data nahi mil saka. Iss hafte trade nahi hoga.
+2025-08-02 10:57:14,472 - mt5_connector - INFO - MT5 connection closed.
+2025-08-02 10:57:14,472 - strategy_logic - INFO - Trading logic cycle complete.
+2025-08-02 10:57:14,473 - strategy_logic - INFO - ==================================================
+
+2025-08-02 11:03:37,895 - __main__ - INFO - Bot stopped manually by user.
+2025-08-02 11:03:48,988 - __main__ - INFO - >>> Automated Trading Bot Started <<<
+2025-08-02 11:03:48,989 - __main__ - INFO - Strategy scheduled for every sunday at 22:15 (Europe/Stockholm)
+2025-08-02 11:03:49,066 - __main__ - INFO - Scheduler triggered. Running the trading strategy.
+2025-08-02 11:03:49,066 - strategy_logic - INFO - ==================================================
+2025-08-02 11:03:49,066 - strategy_logic - INFO - Trading logic shuru... Time: 2025-08-02 07:33:49.066826+02:00
+2025-08-02 11:03:49,081 - mt5_connector - INFO - MT5 connected and logged in to account 95136467.
+2025-08-02 11:03:49,083 - mt5_connector - ERROR - Price fetching me error aaya: 'TerminalInfo' object has no attribute 'time_zone'
+Traceback (most recent call last):
+  File "C:\MTradingBot\mt5_connector.py", line 45, in get_market_prices
+    broker_tz_str = terminal_info.time_zone
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'TerminalInfo' object has no attribute 'time_zone'
+2025-08-02 11:03:49,084 - strategy_logic - WARNING - Price data nahi mil saka. Iss hafte trade nahi hoga.
+2025-08-02 11:03:49,085 - mt5_connector - INFO - MT5 connection closed.
+2025-08-02 11:03:49,086 - strategy_logic - INFO - Trading logic cycle complete.
+2025-08-02 11:03:49,087 - strategy_logic - INFO - ==================================================
+
+2025-08-02 11:04:20,779 - __main__ - INFO - Bot stopped manually by user.
+2025-08-02 11:07:51,842 - __main__ - INFO - >>> Automated Trading Bot Started <<<
+2025-08-02 11:07:51,842 - __main__ - INFO - Strategy scheduled for every sunday at 22:15 (Europe/Stockholm)
+2025-08-02 11:07:51,919 - __main__ - INFO - Scheduler triggered. Running the trading strategy.
+2025-08-02 11:07:51,920 - strategy_logic - INFO - ==================================================
+2025-08-02 11:07:51,920 - strategy_logic - INFO - Trading logic shuru... Time: 2025-08-02 07:37:51.920367+02:00
+2025-08-02 11:07:51,931 - mt5_connector - INFO - MT5 connected and logged in to account 95136467.
+2025-08-02 11:07:51,934 - mt5_connector - INFO - 
+
+--- DEBUG: Inspecting TerminalInfo Object ---
+2025-08-02 11:07:51,936 - mt5_connector - INFO - --- END OF DEBUG ---
+
+2025-08-02 11:07:51,936 - mt5_connector - WARNING - Could not detect timezone automatically. Using a safe default: Etc/GMT+3
+2025-08-02 11:07:52,821 - mt5_connector - INFO - Found Friday close price: 43958.8 at 2025-07-16 07:44:00-03:00
+2025-08-02 11:07:52,823 - strategy_logic - INFO - Prices Fetched: Friday Close=43958.80, Sunday Open=43959.40
+2025-08-02 11:07:52,823 - strategy_logic - INFO - Gap Analysis: Points=0.60, Percentage=0.001%
+2025-08-02 11:07:52,824 - strategy_logic - INFO - Gap threshold not met. No trade this week.
+2025-08-02 11:07:53,776 - telegram_notifier - INFO - Telegram notification safalta se bheja gaya.
+2025-08-02 11:07:53,780 - mt5_connector - INFO - MT5 connection closed.
+2025-08-02 11:07:53,780 - strategy_logic - INFO - Trading logic cycle complete.
+2025-08-02 11:07:53,781 - strategy_logic - INFO - ==================================================
+
+2025-08-02 11:08:23,310 - __main__ - INFO - Bot stopped manually by user.
+2025-08-02 11:22:21,202 - __main__ - INFO - >>> Automated Trading Bot Started <<<
+2025-08-02 11:22:21,203 - __main__ - INFO - Strategy scheduled for every sunday at 22:15 (Europe/Stockholm)
+2025-08-02 11:22:21,282 - __main__ - INFO - Scheduler triggered. Running the trading strategy.
+2025-08-02 11:22:21,282 - strategy_logic - INFO - ==================================================
+2025-08-02 11:22:21,283 - strategy_logic - INFO - Trading logic shuru... Time: 2025-08-02 07:52:21.283126+02:00
+2025-08-02 11:22:21,293 - mt5_connector - INFO - MT5 connected and logged in to account 95136467.
+2025-08-02 11:22:21,294 - mt5_connector - INFO - Using configured broker timezone: Etc/GMT+3
+2025-08-02 11:22:21,296 - mt5_connector - ERROR - Friday (2025-08-01) ka koi price data nahi mila.
+2025-08-02 11:22:21,297 - strategy_logic - WARNING - Price data nahi mil saka. Iss hafte trade nahi hoga.
+2025-08-02 11:22:21,297 - mt5_connector - INFO - MT5 connection closed.
+2025-08-02 11:22:21,297 - strategy_logic - INFO - Trading logic cycle complete.
+2025-08-02 11:22:21,297 - strategy_logic - INFO - ==================================================
+
+2025-08-02 11:38:42,405 - __main__ - INFO - Bot stopped manually by user.
+2025-08-02 11:38:51,586 - __main__ - INFO - >>> Automated Trading Bot Started <<<
+2025-08-02 11:38:51,586 - __main__ - INFO - Strategy scheduled for every sunday at 22:15 (Europe/Stockholm)
+2025-08-02 11:38:51,664 - __main__ - INFO - Scheduler triggered. Running the trading strategy.
+2025-08-02 11:38:51,669 - strategy_logic - INFO - ==================================================
+2025-08-02 11:38:51,669 - strategy_logic - INFO - Trading logic shuru... Time: 2025-08-02 08:08:51.669744+02:00
+2025-08-02 11:38:51,684 - mt5_connector - INFO - MT5 connected and logged in to account 95136467.
+2025-08-02 11:38:51,685 - mt5_connector - INFO - Using configured broker timezone: Etc/GMT+3
+2025-08-02 11:38:51,685 - mt5_connector - ERROR - Friday (2025-08-01) ka koi price data nahi mila.
+2025-08-02 11:38:51,685 - strategy_logic - WARNING - Price data nahi mil saka. Iss hafte trade nahi hoga.
+2025-08-02 11:38:51,685 - mt5_connector - INFO - MT5 connection closed.
+2025-08-02 11:38:51,685 - strategy_logic - INFO - Trading logic cycle complete.
+2025-08-02 11:38:51,686 - strategy_logic - INFO - ==================================================
+
+2025-08-02 11:46:37,468 - __main__ - INFO - Bot stopped manually by user.
+2025-08-02 11:46:53,586 - __main__ - INFO - >>> Automated Trading Bot Started <<<
+2025-08-02 11:46:53,587 - __main__ - INFO - Strategy scheduled for every sunday at 22:15 (Europe/Stockholm)
+2025-08-02 11:46:53,666 - __main__ - INFO - Scheduler triggered. Running the trading strategy.
+2025-08-02 11:46:53,667 - strategy_logic - INFO - ==================================================
+2025-08-02 11:46:53,667 - strategy_logic - INFO - Trading logic shuru... Time: 2025-08-02 08:16:53.667476+02:00
+2025-08-02 11:46:53,679 - mt5_connector - INFO - MT5 connected and logged in to account 95136467.
+2025-08-02 11:46:53,681 - mt5_connector - INFO - Using configured broker timezone: Etc/GMT+3
+2025-08-02 11:46:53,748 - mt5_connector - INFO - Found last Friday's close price: 1.15873 at 2025-08-01 20:58:00-03:00
+2025-08-02 11:46:53,749 - strategy_logic - INFO - Prices Fetched: Friday Close=1.16, Sunday Open=1.16
+2025-08-02 11:46:53,750 - strategy_logic - INFO - Gap Analysis: Points=0.00, Percentage=0.006%
+2025-08-02 11:46:53,750 - strategy_logic - INFO - Gap threshold not met. No trade this week.
+2025-08-02 11:46:59,879 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8004648715:AAG7pcZ_wl927IWiQR3ZTEpVBPl4UkaPcCA/sendMessage "HTTP/1.1 200 OK"
+2025-08-02 11:46:59,883 - telegram_notifier - INFO - Telegram notification safalta se bheja gaya.
+2025-08-02 11:46:59,889 - mt5_connector - INFO - MT5 connection closed.
+2025-08-02 11:46:59,890 - strategy_logic - INFO - Trading logic cycle complete.
+2025-08-02 11:46:59,890 - strategy_logic - INFO - ==================================================
+
+2025-08-02 15:41:55,162 - __main__ - INFO - Bot stopped manually by user.

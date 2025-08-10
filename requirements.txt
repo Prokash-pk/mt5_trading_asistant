@@ -1,0 +1,4 @@
+metatrader5
+schedule
+pytz
+python-telegram-bot
